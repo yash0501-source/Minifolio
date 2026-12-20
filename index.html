@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: #ede9fe;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 40PX;
+
+        }
+        #container
+        {
+            background-color: #f5f3ff;
+            max-width: 600px;
+            margin: auto;
+            padding: 40px;
+            border-radius: 14px;
+
+        }
+        h1,#about,#actions,#skills,#hidden
+        {
+            text-align: center;
+
+        }
+        b,.skill
+        {
+            color: #6d28d9;
+
+        }
+        .skill
+        {
+            display: inline-block;
+            background-color: white;
+            font-weight: bold;
+            padding: 8px 14px;
+            border-radius: 20px;
+            margin: 5px;
+        }
+        button{
+            background-color: #6d28d9;
+            color: white;
+            font-weight: bold;
+            padding: 12px 18px;
+            border-radius: 8px;
+            border: 0;
+            margin: 20px 5px;
+        }
+        #hidden
+        {
+            background-color: white;
+            border-radius: 8px;
+            padding: 16px;
+            display: none;
+        }
+        button:hover 
+        {
+            background-color: rgb(81,0,143 green blue / alpha);
+            transform: translate(-5px);
+        }
+        </style>
+
+</head>
+<body>
+    <div id="container">
+        <h1>Yash</h1>
+        <p id="about"> Hi , I am learning <b> MERN Stack </b>Development</p>
+        <div id="skills">
+            <p class="skill">HTML</p>
+            <p class="skill">CSS</p>
+            <p class="skill">Javascript</p>
+
+        </div>
+       <div id="actions">
+        <button onclick="showAbout()">About me</button>
+        <button onclick="showCert()">certificate</button>
+        <button onclick="showContact()">contact me</button>
+        <button onclick="showProject()">project</button>
+       </div>
+       <div id="hidden"></div>
+    </div>
+    <script>
+        let box = document.getElementById("hidden")
+        function showAbout()
+        {
+            box.style.display = "block";
+            box.innerText = "I am learning Computer Engineering";
+        }
+          function showCert()
+        {
+            box.style.display = "block";
+            box.innerText = "JAVA SULL STACK DEVELOPER";
+        }
+          function showContact()
+        {
+            box.style.display = "block";
+            box.innerText = "yash12@gmail.com";
+        
+        }
+          function showProject()
+        {
+            box.style.display = "block";
+            box.innerText = "VIRTUAL BANK SYSTEM";
+        }
+
+
+    </script>
+</body>
+</html>
